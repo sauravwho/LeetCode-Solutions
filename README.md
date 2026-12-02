@@ -341,6 +341,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [0523-continuous-subarray-sum](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0836-rectangle-overlap](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0836-rectangle-overlap/) | Easy |
+| [0878-nth-magical-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1025-divisor-game](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
@@ -418,6 +419,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [0268-missing-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0704-binary-search](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
+| [0878-nth-magical-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [1201-ugly-number-iii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -1082,6 +1084,7 @@ Each problem gets its own folder, auto-generated on submission:
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0878-nth-magical-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [1201-ugly-number-iii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
@@ -1094,5 +1097,6 @@ Each problem gets its own folder, auto-generated on submission:
 ## Inclusion-Exclusion Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0878-nth-magical-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [1201-ugly-number-iii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
