@@ -259,6 +259,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
@@ -430,6 +431,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sauravwho/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3532-path-existence-queries-in-a-graph-i/) | Medium |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -453,6 +455,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [2343-query-kth-smallest-trimmed-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -578,6 +581,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [3536-maximum-product-of-two-digits](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3731-find-missing-elements](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -916,6 +920,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1738-find-kth-largest-xor-coordinate-value/) | Medium |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
+| [3759-count-elements-with-at-least-k-greater-values](https://github.com/sauravwho/LeetCode-Solutions/tree/main/3759-count-elements-with-at-least-k-greater-values/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
