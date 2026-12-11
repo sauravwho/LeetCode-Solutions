@@ -298,6 +298,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [0451-sort-characters-by-frequency](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0771-jewels-and-stones](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [1122-relative-sort-array](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -355,6 +356,7 @@ Each problem gets its own folder, auto-generated on submission:
 | [0836-rectangle-overlap](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0836-rectangle-overlap/) | Easy |
 | [0878-nth-magical-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0878-nth-magical-number/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [1025-divisor-game](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1201-ugly-number-iii/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -1072,6 +1074,7 @@ Each problem gets its own folder, auto-generated on submission:
 | ------- | ------- |
 | [0287-find-the-duplicate-number](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/sauravwho/LeetCode-Solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sauravwho/LeetCode-Solutions/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
